@@ -18,3 +18,7 @@ As a programmer usually I wan't to know who did something at some point. Who is 
 [qoute, Me]
 ____
 This happend then and that took this long.
+____
+
+== The point!
+Vura was not created to deal with real challenges of time computation, nor does it provide out of the box solution for formatting. It doesn't try to solve all problems just one. **How to work with time as value**
