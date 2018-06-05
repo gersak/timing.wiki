@@ -13,7 +13,7 @@ Time is not simple I can tell you that! A real pickle this time is!
 So far Clojure thought me a few things. Make simple easy and use functions without side effects that operate over immutable values to always produce same results for same input. Simple! (hope not Simpleton)
 
 == What do I care about time?
-As a programmer usually I wan't to know who did something at some point. Who is planning to do something at given point in time? How long did something take? Who will be on vacation or how long was somebody on a vacation trip? Who liked my post and when did he liked it? How old was he/she and when was the post posted? I wish I was working on larger questions, pushing limits working with nanoseconds, estimating computation time and pushing precision to the edge. But I don't. To be honest most of the time it's always the same thing. 
+As a programmer usually I wan't to know who did something at some point. Who is planning to do something at given point in time? How long did something take? Who is on sick leave or how long will somebody be on a vacation? Who liked my post and when did he liked it? How old was he/she and when was the post posted? I wish I was working on larger questions, pushing limits working with nanoseconds, estimating computation time and pushing precision to the edge. But I don't. To be honest most of the time it's always the same thing. 
 
 [qoute, Me]
 ____
