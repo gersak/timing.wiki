@@ -8,7 +8,7 @@ ____
 Everybody knew that Mr. Computer Programmer Engineer was right to say so and it was wrong to split pretty seconds( as well as number math is so much easier when you don't have to split your fingers). In the end millisecond is just as beautiful as second is. It is just that "everybody" wasn't used to it. But they will be... At least until Mr. Future Computer Programmer Engineer arrives with pretty nanosecond idea.
 
 == Value doesn't matter!
-How can you say that. Vura is all about time and value and stuff... 
+How can you say that? Vura is all about time and value and stuff... 
 
 .Look:
 [source, clojure]
@@ -44,7 +44,7 @@ How can you say that. Vura is all about time and value and stuff...
 (def week (* 7 day))
 ----
 {nbsp} +
-Did something change? Sure, finger math size changed. Ratios are still the same only base of computation is different. But it doesn't matter if we are operating with +, -, /, *, or round-number on defined values we are still a OK. Point is this approach doesn't break the code if we change base unit. It shouldn't. We are operating on value whatever that value is as long as it lower than minute we are good.
+Did something change? Sure, finger math size changed. Ratios/relations are still the same only base of computation is different. But it doesn't matter if we are operating with +, -, /, *, or round-number on defined values we are still a OK. Point is this approach doesn't break the code if we change base unit. It shouldn't. We are operating on value whatever that value.
 
 == Date is the Gate
 To the value domain. If we say that we wan't to work with Date as numeric value than this is only point of implementation( except above) that does matter. How to transform **Date -> value**( second, millisecond, nanosecond) and how to transform back when computation is over from **value -> Date**.
