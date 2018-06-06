@@ -4,8 +4,42 @@ There was a second. Second was pretty and well known throughout the world and ev
 ____
 "Hey! Let's think about this. We don't want to be week on seconds charms and we should think this throughout. One day millisecond will be a second or maybe even a minute but second can never be a millisecond. Not as whole at least. I say that millisecond is more beautiful than second is"
 ____
-{wbs} +
+{nbsp} +
 Everybody knew that Mr. Computer Programmer Engineer was right to say so and it was wrong to split pretty seconds( as well as number math is so much easier when you don't have to split your fingers). In the end millisecond is just as beautiful as second is. It is just that "everybody" wasn't used to it. But they will be... At least until Mr. Future Computer Programmer Engineer arrives with nanosecond.
 
 == Value doesn't matter!
 How can you say that. Vura is all about time and value and stuff... 
+
+.Look
+[source, clojure]
+----
+;; Everybody loves second
+(def second 1)
+(def millisecond (/ second 1000))
+(def microsecond (/ millisecond 1000))
+(def nanosecond (/ microsecond 1000))
+(def minute 60)
+(def hour (* 60 minute))
+(def day (* 24 hour))
+(def week (* 7 day))
+
+;; Everybody loves millisecond
+(def millisecond 1)
+(def second (* millisecond 1000)
+(def microsecond (/ millisecond 1000))
+(def nanosecond (/ microsecond 1000))
+(def minute 60)
+(def hour (* 60 minute))
+(def day (* 24 hour))
+(def week (* 7 day))
+
+;; Everybody loves nanosecond
+(def nanosecond 1)
+(def millisecond (* 1000 nanosecond))
+(def second (* millisecond 1000)
+(def microsecond (/ second 1000))
+(def minute 60)
+(def hour (* 60 minute))
+(def day (* 24 hour))
+(def week (* 7 day))
+----
