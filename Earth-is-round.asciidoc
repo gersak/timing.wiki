@@ -1,1 +1,2 @@
 == So are numbers
+How to reason about time and date and timezones. Let's tackle one at the time. First date and time. Lets say that we are looking at the eve of UNIX epoch time. The day is **#inst "1970-01-01T00:00:00.000-00:00"** , Thursday in Greenwich and Wednesday in New York.
